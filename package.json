@@ -1,0 +1,9 @@
+{
+  "name": "studykit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estudia con un plan, no con presión.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
